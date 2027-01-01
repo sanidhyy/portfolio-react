@@ -61,8 +61,8 @@ importers:
         specifier: ^17.14.0
         version: 17.14.0
       netlify-cli:
-        specifier: ^27.19.0
-        version: 27.19.0(@types/node@26.6.4)(picomatch@4.0.7)(supports-color@11.0.0)(unstorage@1.17.5)
+        specifier: ^27.33.0
+        version: 27.33.0(@types/node@26.6.4)(picomatch@4.0.7)(supports-color@11.0.0)(unstorage@1.17.5)
       sass:
         specifier: ^1.108.2
         version: 1.108.2
@@ -1830,19 +1830,20 @@ packages:
       '@emnapi/core': ^1.7.1 || 2.0.0-beta.2
       '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2
 
+  '@netlify/access-dev@0.1.1':
+    resolution: {integrity: sha512-AkgywujNVGb+mkp7ncHPEJ4MRk+iFFQ1LjkbO1bwuBx4XnrUJNhCXAa0GTCLY90EMemHUaUUGhWED+ZEvcBPow==}
+    engines: {node: '>=22.12.0'}
+
   '@netlify/ai@1.0.4':
     resolution: {integrity: sha512-LJSgeXW4p+MlJeOgTw0nGhmAXVk1u0pIoIw1vbI5fR6N6LBWt8eo6ODxfuQB5rHbcrLRvE+QvuRKHHIY3zTWjw==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/api@15.1.6':
-    resolution: {integrity: sha512-tkB+OsnDyvMykt9QzSgebkNIJzsPFnGKj2PKVXapJenMXCAHFstUwGEaNzk7t14hz5MxSu5IqpDbk1q3MHLeLg==}
+  '@netlify/api@15.1.8':
+    resolution: {integrity: sha512-4aoMblN026ngtUWO67pCBGR5/KLPcEumrDmPy8y9Sk9m3K/8ZvIhsYtbNPLaQh/t88KrMWnftMVRG8gn12NFLw==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/binary-info@1.0.0':
-    resolution: {integrity: sha512-4wMPu9iN3/HL97QblBsBay3E1etIciR84izI3U+4iALY+JHCrI+a2jO0qbAZ/nxKoegypYEaiiqWXylm+/zfrw==}
-
-  '@netlify/blobs@11.1.4':
-    resolution: {integrity: sha512-rtvtXG0NQkmIdpdI8AI/LKesf3TdZJwNP0VaxodPpb/yYzME62YAaqYVmB2MC5gO5Wxls1aIzcCK2xJFRNRhoQ==}
+  '@netlify/blobs@11.1.15':
+    resolution: {integrity: sha512-XYAFrIp+HqUB/Q6PghOMa24MSx6sVSvEW+Sm54jqfYRcrSP+cZTBl/daVz7IYwjEb169Q/fuZAdHB6eDafi1cg==}
     engines: {node: '>=22.12.0'}
 
   '@netlify/blobs@11.1.9':
@@ -1854,8 +1855,8 @@ packages:
     engines: {node: '>=22.12.0'}
     hasBin: true
 
-  '@netlify/build@37.7.6':
-    resolution: {integrity: sha512-zJOi+2oidkokPB9vZhelEheh2G3nlAUoUkQqNsSEa3OXLpWCRKBXu0xmt1ZFGB7rfWjMFZ0Ryr885hiCrNe7iw==}
+  '@netlify/build@37.11.4':
+    resolution: {integrity: sha512-cnnnLvKfVaHzfpVSABtKDESozGdFin/cdD9t1rvkFCBmgfKhr3UYqmOFojRQLPlN8Fjy1YgmjB5uXdh0eiMgqw==}
     engines: {node: '>=22.12.0'}
     hasBin: true
     peerDependencies:
@@ -1873,12 +1874,12 @@ packages:
     resolution: {integrity: sha512-xT8DGkqwnw3C1TzBmgvJl8NyEugGNKoj6o5aKoSPxKXLGI2Hfm6JodsSHwl9r5drotMMY+x1rH5GjprLngKvIA==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/cache@4.2.1':
-    resolution: {integrity: sha512-10RASHobwpQ3DKKptwPen6zxpbNUBCE+5WWFufOlRwyfNjwhY95h3XuvPFLNQMuROcZY9Yiw++Xww+qkcLkZtw==}
+  '@netlify/cache@4.2.5':
+    resolution: {integrity: sha512-ArO1cjRaPe5yJCRc4jXI57EonTYjsTXJyAUzqAmH5zDQIN3veDN28qsIFwleHGXI1teyS5qa8gjPb3igUyOjHw==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/config@25.6.2':
-    resolution: {integrity: sha512-pmDwas5me8vJXS/QodscQ+VxbPZRuFGnQfnakcd7p45STP+ChSM+XoMrBvhBLPNlkzMurt4YEg913p6tZLdc1w==}
+  '@netlify/config@25.9.2':
+    resolution: {integrity: sha512-MDZ7tX1Wje2Vihfpdo2DXbp5kaTFolJXmjNe61M+SvOCXgYe+cJOqZ7YVe/zNlbHfbIXirJhHCZih29sHxdoaA==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
@@ -1886,50 +1887,54 @@ packages:
     resolution: {integrity: sha512-nC3W66kUU5BYFlDVdbg5sPr0imRBdwd353OkneHVfJNRScswXLXuAmrj1Ol2Ehz0Y7MOY9eEz7S7N+WbpJ5slA==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/dev-utils@6.0.3':
-    resolution: {integrity: sha512-p+M9a8mI0H0rRohY7Z4TkblvJMwsl5nfNKzmmhz1XBgSLBoDcgwf1TroHvM0TyK5sRiD8LViXe1wuJbzYlilUQ==}
-    engines: {node: '>=22.12.0'}
-
   '@netlify/dev-utils@6.1.0':
     resolution: {integrity: sha512-54qIS9iuZNEPxVgsRXN9XzbpYY8H0ksl/YRH0/tyI/TlbHkrBeg3iY0xEXQgLZRcigcCy/GUIcrmyscbjSRGPw==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/dev@5.2.0':
-    resolution: {integrity: sha512-OR75BwVFFtALywaiNlqaG0QCjd9xs/zapveV+W5xRMslWk6MlatXU3zKwiVr0MnUp3b6lSSEzwmyg2g/spV+uA==}
+  '@netlify/dev-utils@6.1.3':
+    resolution: {integrity: sha512-E7otBOg5O5Kl+V+MTlixMX9EUfm3ZldnE9z66pqOj9ZM3xQT+3ATPwBwIVmhZnyfmEBTcopGDMfL31bBoKTTDg==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/edge-bundler@16.2.0':
-    resolution: {integrity: sha512-9o7WJS+bDYfuGnKHuRIfzoT4nbf+0rJuFv/P4OtiYx1pWfgVGVHo1ht7eYUngz82swtNZ8mzIpRoTO5U1so9FA==}
+  '@netlify/dev@5.3.0':
+    resolution: {integrity: sha512-d0TVt1ZoKTx0KtEAAG7pb+JtE+gwJ+NXYbO9wiJZ4pEbsY57Hfbk3VvbxWTvzf/wUZ8nYcpC9ZXnpyQPrwOjGg==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/edge-functions-bootstrap@2.16.0':
-    resolution: {integrity: sha512-v8QQihSbBHj3JxtJsHoepXALpNumD9M7egHoc8z62FYl5it34dWczkaJoFFopEyhiBVKi4K/n0ZYpdzwfujd6g==}
+  '@netlify/edge-bundler@16.2.2':
+    resolution: {integrity: sha512-ovdDDHfFbdZgQVGjTAZDAuG7x6XdG8wV1LmjVTjbQtsg1pWv+Cm1uvrG7/SGLa1mw5Uju7gvBJh7Bv9bBzrP2Q==}
+    engines: {node: '>=22.12.0'}
 
-  '@netlify/edge-functions-bootstrap@3.2.0':
-    resolution: {integrity: sha512-j1xNt9DLG3l2m5lfkJfF1cTmof9sLp9v60kvB8+PORTqg4ngzCmfA4dxJHAibGbcjOT8kECG4oxmcEfET7FFag==}
+  '@netlify/edge-functions-bootstrap@4.1.0':
+    resolution: {integrity: sha512-rJO+6fKiXH3LnSW4/HqJpsKskxx/mikC8sYDaOiTFHAqUSGh2YmWpL6532QnNGAbZEJ3UfZzCBHI3+xv/4jgMQ==}
 
-  '@netlify/edge-functions-dev@2.0.8':
-    resolution: {integrity: sha512-ANYI8L27U6GPgIqFgFcjrhPtZdjxupXgBwtBsfeieGqz1wlwNLL3NYxZ6Ilxpq1XQPkkdvJ/oW/FZ5X7Estpbw==}
+  '@netlify/edge-functions-bootstrap@4.2.0':
+    resolution: {integrity: sha512-P1Jqlh9eGsfERRhch8uHCxZ6KksrwTT2R/3Tcfs+7LRdAgKQkbu82E+fbSUS2H/uoXB+Q80jQRkFEhqzG+OpyQ==}
+
+  '@netlify/edge-functions-dev@2.1.0':
+    resolution: {integrity: sha512-jpnK59woPCJ/zU5rhXMHbgHt9jYR7YUMLzjn8cwpKqx/6WmoUBnN8l5+P5caIKNWWUzpUQAi0Je8pAet1F3pWA==}
     engines: {node: '>=22.12.0'}
 
   '@netlify/edge-functions@4.0.4':
     resolution: {integrity: sha512-OGPI1E8hjKcmXejKvzf/t7KQAcZjS1YqNujL9sohLC3iD2kWu8I0p0Athgk4lGjvner4BWegqBfuYLaPL5RveQ==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/functions-dev@2.0.18':
-    resolution: {integrity: sha512-8vFYhLThTsZvGwkbXjHpio9vVwhK44kI+S/ZdFtz/kH3fQ2khcP1+iR4GS5m9M4RyB3DW2Kt/8xX/6fulV60Bw==}
+  '@netlify/edge-functions@5.1.1':
+    resolution: {integrity: sha512-OiCXjWl423lYJKylIsNb/yv2JFllVGSKhVuOOqyRtg2yOBM0nZUL0DDdsR5X90HfAUZ38JavtKFgViMGsQh7UQ==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/functions-utils@7.1.22':
-    resolution: {integrity: sha512-82m0Wa03gqxWxcw1XHozNpIdxrtCqtkVieQzsniuqGbvMqW7RxvbpwC/czEXvnBiI8TiWlq28Bu9Yuq71biQGA==}
+  '@netlify/functions-dev@2.0.25':
+    resolution: {integrity: sha512-UNHaKjDCTbrTYitYBkYzAJ/xtx0NyTS0YJkX4anCIRV7062Agvz6xKveHsBQ7ZythV5eVQAMIizboho0Tjf7bg==}
+    engines: {node: '>=22.12.0'}
+
+  '@netlify/functions-utils@7.1.27':
+    resolution: {integrity: sha512-uNcZTFIBfr4gWLl4vytAhLNZROAgY2yOuxlCkpYKxnXs3reR8O3T8w9nutKOkxAW2DwgqSuMG/ETuIgbsgIXbw==}
     engines: {node: '>=22.12.0'}
 
   '@netlify/functions@6.1.0':
     resolution: {integrity: sha512-Kwbood+CBR0okDmimwQ7YhsLU5jV0ON/8f6SvaTklVqDMOMfaHhaSsl6ELgnpWwlKgnkDYUf1Sg2BIJnrenRrA==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/functions@6.1.1':
-    resolution: {integrity: sha512-hTZaFcNZG+ntoAkDBRv+TMN6Nns6+mVAcMGtmXR3lCkhryxydpb2AUZDOz0zx9Zzb750R9UhoqcmfV06og9wFQ==}
+  '@netlify/functions@7.1.1':
+    resolution: {integrity: sha512-LCfz+px+NaCYsIwMVtiinWtLThPndVJfP92cp3smT+nEVr4tNnt+HfftUbZEa//ID2hDjZxwIkB9D1aROBMV+g==}
     engines: {node: '>=22.12.0'}
 
   '@netlify/git-utils@7.1.1':
@@ -1940,8 +1945,12 @@ packages:
     resolution: {integrity: sha512-ooiSc/eN/ktuugZmY4GVPh6nBYz2um0zpemokDvTLLQPF12QyXil8N6fr82wdLi03WNowwiL98eultZkTyHlyw==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/headers@3.0.6':
-    resolution: {integrity: sha512-KP8AkI5rFoZTOoxPC/IBZFTpn1zY3rSG/t5HF8Gi0l5w89+SpgGN2Ysb9OGxxWaYzRjSuCQp+V8f6KfSuj4fow==}
+  '@netlify/headers@3.0.9':
+    resolution: {integrity: sha512-BH5wLHplH9njchOnEvneMpWBXhUl/l4YxGljPIV7v2+2UT3AGc5G3xFDyoGC23qlTniRiJ32poQYxaXQqd/WFw==}
+    engines: {node: '>=22.12.0'}
+
+  '@netlify/images@2.0.10':
+    resolution: {integrity: sha512-CxW8bqqRmUQfcihKw0N3x2dnbEn8EGcRZ2ato/P1xuiMG1a2ZqVbPrhPUq2rL/OgT7jbsXCG3Gvuuu2luI/0+w==}
     engines: {node: '>=22.12.0'}
 
   '@netlify/images@2.0.7':
@@ -2024,9 +2033,9 @@ packages:
     resolution: {integrity: sha512-siVwmrp7Ow+7jLALi6jXOja4Y4uHMMgOLLQMgd+OZ1TESOstrJvkUisJEDAc9hx7u0v/B0mh5g1g1huiH3uS3A==}
     engines: {node: '>=18.14.0'}
 
-  '@netlify/open-api@2.63.1':
-    resolution: {integrity: sha512-u0IX6OE3ezwbfLjSVIvLpN+wSkMMoq8dXwKcI/EUSAEDMgQ7Rwy/MR47NsjgSKMTyFqmvseCzP0+dSM7J5gvjg==}
-    engines: {node: '>=14.8.0'}
+  '@netlify/open-api@3.2.0':
+    resolution: {integrity: sha512-ZPl+JI1E/tCnDck57fD1SfDGYoflTkeOpAMe8C8HTJW0KLifjX5C0fDprBhlE5XtC3xvk+s83ELb/3jZSN/Isw==}
+    engines: {node: '>=22.13.0'}
 
   '@netlify/opentelemetry-utils@4.0.1':
     resolution: {integrity: sha512-E5rxsA7vv8QCXl/RMNxi+dCDMGgjI3SeucPIZd7HF1GV7Yy1V1hCLggznv0EsolLfNw9GIoBrI5ea5XOjOgrEg==}
@@ -2034,8 +2043,8 @@ packages:
     peerDependencies:
       '@opentelemetry/api': ~1.9.0
 
-  '@netlify/otel@7.0.4':
-    resolution: {integrity: sha512-HrGxXgauSZEzSd2mKu5YlqCvHpaNjQzf/yvwBdVXstZLRWWvbWIZBanrbXG0poyq70PBuiL+zVp3lU48aWnRNg==}
+  '@netlify/otel@7.0.11':
+    resolution: {integrity: sha512-GtPsKKHNPBNS+hM9ZfNwwZWb13plZrXTG3UnI6uoftbzqCnCmRDpzG1Bi6S82MljoZQsIzFLkXe4WGOyzTuogg==}
     engines: {node: '>=22.12.0'}
 
   '@netlify/otel@7.0.8':
@@ -2058,8 +2067,8 @@ packages:
     resolution: {integrity: sha512-2Wg2em5rUi9EXKz5z4MAUb2Pfoyxm+jJpERYyIuYOwm6pfQHQCBjOD+HoW2CzDS859c0FlxNdnxq50bkfdKiLA==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/redirects@4.1.4':
-    resolution: {integrity: sha512-Qsy18MaNIdK/+CpfA9skdV4N7ofiEhbclrexTM0qp/SWZVIDbSe8QAsW5U1PtlFY+8qVgKsT3dmOcm/3ElQfiw==}
+  '@netlify/redirects@4.1.7':
+    resolution: {integrity: sha512-K+edG6MX5daQvqYAhsQAfGwEWtBX6zuFut7/vkRjJqs7vSjsdTpd+GYCGxhj+jdqwCmA9qUZLuDJ6zbEiJ+SLA==}
     engines: {node: '>=22.12.0'}
 
   '@netlify/run-utils@7.1.0':
@@ -2074,16 +2083,24 @@ packages:
     resolution: {integrity: sha512-PythjseqdFTvaTK28IiRZ/w0YOZKgyBDxiXuCNEwCBxidnKZ7najsOMtstwwzmsRtfHbmXHOB5NLaGCnvnvBTg==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/runtime@5.0.14':
-    resolution: {integrity: sha512-LCUi6+FIpcLjG+CyKviyxrp7mb4E7gFVRgqo3CSrX3RcUYC0S0/jnNHJQzCT1j4RvcS//x4d2vot/BkPhWhYpA==}
+  '@netlify/runtime-utils@3.2.1':
+    resolution: {integrity: sha512-T1wWlCeWKm9BtOeEzX6NIo6E3k2EP6cDuJKSSW9fXtfVh9WRif7BDeSz5Ie521Y6VW7541uyXpULkZCuTGrKGQ==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/server-dev@0.1.8':
-    resolution: {integrity: sha512-QzuG1CcrR5/NXrtBHLuwRwdrAE+VFzaJgcIVqpI1jK0BgJjjDgRxoQA4WRwdm+VTFo6ys69kJr4H2oq8Mnlenw==}
+  '@netlify/runtime@6.0.2':
+    resolution: {integrity: sha512-bLLa0LDHvOkn3Fr9AFBgBysy+jPBsoJDC6cMCmVQk7+0HbVYOzMbxE0QAY/aFKek+DwyPUrQGOc0MeHOjKFwrw==}
+    engines: {node: '>=22.12.0'}
+
+  '@netlify/server-dev@0.1.14':
+    resolution: {integrity: sha512-kkqrpVSF1qCduJWfOD54TKP0MTabaPaZhMHBvFBajRDRryAVQy4lmTJKxjf/OdbSQhkkJ9I43La5Gv2SKubFOQ==}
     engines: {node: '>=22.12.0'}
 
   '@netlify/serverless-functions-api@2.24.0':
     resolution: {integrity: sha512-wDmDnoHVvgDSZTMURUOtqOnsr6SJdWc2DGXtZFRlDau3vC8pgOFxjelS8WBI4TRo8T2eCyjvC0P1E20uL7VU8w==}
+    engines: {node: '>=18.0.0'}
+
+  '@netlify/serverless-functions-api@2.33.0':
+    resolution: {integrity: sha512-X8rUob67mNc75FOKzGLCvWtHDbhqtFwY7D5CbMS3o7tOp0SvZvqkvrigaTT8LsSl70lAZlGfTPm6sODwy3dXog==}
     engines: {node: '>=18.0.0'}
 
   '@netlify/static@4.0.1':
@@ -2102,8 +2119,12 @@ packages:
     resolution: {integrity: sha512-LwPy3VpwMTETniJEgLr67yP8Rt8eORZaQ/NwVXhOOkv9q1F2SANSoJbfkhEmyLpwQ/aoPTAi0bULBDlFHXwEQA==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/zip-it-and-ship-it@16.6.0':
-    resolution: {integrity: sha512-dr/7dI4lKXtz44wDEgzVZPUhly9aaUYmJHIY1B6PIrDzi0LIbS+nEbaiB7D1xce0/qLGqgscPrvZtdmA1pL7yA==}
+  '@netlify/types@4.1.0':
+    resolution: {integrity: sha512-7ZEBvOy3HeOLXfEyFRv22+OZEWXH6AzPckPt6W9chKDKIchOlwgDwdWDbP+SwomRMa6tuu8b1y+mrKCf1C34/Q==}
+    engines: {node: '>=22.12.0'}
+
+  '@netlify/zip-it-and-ship-it@16.9.2':
+    resolution: {integrity: sha512-IgyM9CpkOAAn8c5jcz5WHZI0XTDkuY1WuTiT/HjiFBs82GDD6HbaEa6PgiJhxlUA34CBV7VSQ3xNetswcqJ27A==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
@@ -2138,10 +2159,6 @@ packages:
     resolution: {integrity: sha512-GbdWJOmmBO3xmrVjDXeWG7tXl4vzeGZ+af9ztCfAmhOPEkd/+eeAAadzQPeZoygedqCvsdux3QLq9/MAxusPKg==}
     engines: {node: '>=18.0.0'}
 
-  '@opentelemetry/api-logs@0.221.0':
-    resolution: {integrity: sha512-OlanaW1vv7ufTqQ3/fPLI4arGt5ZoM+P8abOMki6uEYnpRazepSWDwDnnw+la7kE26SHVC18//SMccrDvLKOXQ==}
-    engines: {node: '>=8.0.0'}
-
   '@opentelemetry/api-logs@0.223.2':
     resolution: {integrity: sha512-pKr/0bxkzNPhWKTqqSP2KtPVxqmC2oQrWjUjr4EDHrJCCiRkGIN52m2c7ILhCnQkYKmlTQBiESIEeyg0hlmotQ==}
     engines: {node: '>=8.0.0'}
@@ -2150,20 +2167,8 @@ packages:
     resolution: {integrity: sha512-gLyJlPHPZYdAk1JENA9LeHejZe1Ti77/pTeFm/nMXmQH/HFZlcS/O2XJB+L8fkbrNSqhdtlvjBVjxwUYanNH5Q==}
     engines: {node: '>=8.0.0'}
 
-  '@opentelemetry/context-async-hooks@2.10.0':
-    resolution: {integrity: sha512-bvyMcgLEkozzSzpEEEo1OMoeQ97bxj6Qs2uN3mPrSdDvObMI1myffD/BPqcLlzZO9//d1SqQA/WPw7Cz2AiqhA==}
-    engines: {node: ^18.19.0 || >=20.6.0}
-    peerDependencies:
-      '@opentelemetry/api': '>=1.0.0 <1.10.0'
-
   '@opentelemetry/context-async-hooks@2.12.0':
     resolution: {integrity: sha512-iK/1nD7mmZVkuYjVjkdFBiCvzntJdFny1S3CYbUYyOq7V5enL6XX+gJ7eh965L1LnS11VA8mQ7Ej/ck04SB0MQ==}
-    engines: {node: ^18.19.0 || >=20.6.0}
-    peerDependencies:
-      '@opentelemetry/api': '>=1.0.0 <1.10.0'
-
-  '@opentelemetry/core@2.10.0':
-    resolution: {integrity: sha512-/wNZ8twnEQQA4HoHu22+vcsdru6pWPWxW+7w+FlxT6Id7PE/WIbZmVKkte+PF72e0F2dnImFeHD2syyE1Mw6MQ==}
     engines: {node: ^18.19.0 || >=20.6.0}
     peerDependencies:
       '@opentelemetry/api': '>=1.0.0 <1.10.0'
@@ -2174,34 +2179,15 @@ packages:
     peerDependencies:
       '@opentelemetry/api': '>=1.0.0 <1.10.0'
 
-  '@opentelemetry/instrumentation@0.221.0':
-    resolution: {integrity: sha512-cCk80Z/iRDf/5gfsKMB4f74LqVA5yKETB/9ojPzVW/6/f70iu89nJvGxsFCxx4XfSohaOofkU19kiYm84AiAlw==}
-    engines: {node: ^18.19.0 || >=20.6.0}
-    peerDependencies:
-      '@opentelemetry/api': ^1.3.0
-
   '@opentelemetry/instrumentation@0.223.2':
     resolution: {integrity: sha512-2tRpOgQ91+wC2/h6IDt+dsQNuUlfUR+CVwABceAEtiWtON9JumZR6YQcYCsisNRTX942TnCjPDuBI0xxGgVLHQ==}
     engines: {node: ^18.19.0 || >=20.6.0}
     peerDependencies:
       '@opentelemetry/api': ^1.3.0
 
-  '@opentelemetry/resources@2.10.0':
-    resolution: {integrity: sha512-q6MMm2zhggzsHVNbabYwut+a6nbuQQe3URUoxaojM/8K1IBfwwPzvxIjNi2/lI1TFe+fMHMW9MWhrtDLEXEnkA==}
-    engines: {node: ^18.19.0 || >=20.6.0}
-    peerDependencies:
-      '@opentelemetry/api': '>=1.3.0 <1.10.0'
-
   '@opentelemetry/resources@2.12.0':
     resolution: {integrity: sha512-+rSRoOdln6NhXTVcBdHSlZxJDNzwxadeweK2ltZO3tVtfp6aklABc06xclDk6ovRR+EiGgIcSbh/6NgjFhnb3A==}
     engines: {node: ^18.19.0 || >=20.6.0}
-    peerDependencies:
-      '@opentelemetry/api': '>=1.3.0 <1.10.0'
-
-  '@opentelemetry/sdk-trace-base@2.10.0':
-    resolution: {integrity: sha512-GuYQQT7QD2EeO8lcZLRQzcbOyhqAzL+6WWTKTU9mSUBYBazkEDl+VrQcXQhbB08OWM9anD1aHleVadzulpOaUQ==}
-    engines: {node: ^18.19.0 || >=20.6.0}
-    deprecated: Use @opentelemetry/sdk-trace package
     peerDependencies:
       '@opentelemetry/api': '>=1.3.0 <1.10.0'
 
@@ -2212,25 +2198,12 @@ packages:
     peerDependencies:
       '@opentelemetry/api': '>=1.3.0 <1.10.0'
 
-  '@opentelemetry/sdk-trace-node@2.10.0':
-    resolution: {integrity: sha512-GZK/G6oZyBLGlH1pUgeDch7D91KoHd2uotUGIkWCPi9GI5T9X0p4L7nNAMDR1BQjkRYoDqo+ddfVx9t5Uhys+Q==}
-    engines: {node: ^18.19.0 || >=20.6.0}
-    deprecated: Use @opentelemetry/sdk-trace package
-    peerDependencies:
-      '@opentelemetry/api': '>=1.0.0 <1.10.0'
-
   '@opentelemetry/sdk-trace-node@2.12.0':
     resolution: {integrity: sha512-9DufH1IlmQMoKAfot5y/FhTP1RnmhLb5K6eKmJO/bvzPjYwPAazoiAUbTZFdPbqxOXN0FEbhZx/e6SB1Og4jmg==}
     engines: {node: ^18.19.0 || >=20.6.0}
     deprecated: Use @opentelemetry/sdk-trace package
     peerDependencies:
       '@opentelemetry/api': '>=1.0.0 <1.10.0'
-
-  '@opentelemetry/sdk-trace@2.10.0':
-    resolution: {integrity: sha512-MfQGq3GRmTh5fM/y+OjaO0vj6+luCB1XO2gfXCalKCfgKw0eHL++sm75DNweC6ohlp+aFvACqeE0fYayqdRaoQ==}
-    engines: {node: ^18.19.0 || >=20.6.0}
-    peerDependencies:
-      '@opentelemetry/api': '>=1.3.0 <1.10.0'
 
   '@opentelemetry/sdk-trace@2.12.0':
     resolution: {integrity: sha512-ImVuRQ6faOsTi1Wna88s2avgrrf/iDgXPigIeynkUhjstMuoQUDOJXgkez2j1mlU4btjXcXBGa+q7qKFYR3GsA==}
@@ -3379,6 +3352,11 @@ packages:
 
   ajv-formats@3.0.1:
     resolution: {integrity: sha512-8iUql50EUR+uUcdRQ3HDqa6EVyo3docL8g5WJ3FNcWmu62IbkGUue/pEyLBW8VGKKucTPgqeks4fIU1DA4yowQ==}
+    peerDependencies:
+      ajv: ^8.0.0
+    peerDependenciesMeta:
+      ajv:
+        optional: true
 
   ajv@6.15.0:
     resolution: {integrity: sha512-fgFx7Hfoq60ytK2c7DhnF8jIvzYgOMxfugjLOSMHjLIPgenqa7S7oaagATUq99mV6IYvN2tRmC0wnTYX6iPbMw==}
@@ -3927,10 +3905,6 @@ packages:
   cookie@2.0.1:
     resolution: {integrity: sha512-yuToqVvRrj6pfDXREyQAAv8SkAEk/8GS3jQRTiUMm66TVtBYmqQeoEjL2Lmq8Rpo6271vH76InTChTitEAm65w==}
     engines: {node: '>=22'}
-
-  copy-file@11.1.0:
-    resolution: {integrity: sha512-X8XDzyvYaA6msMyAM575CUoygY5b44QzLcGRKsK3MFmXcOvQa518dNPLsKYwkYsn72g3EiW+LE0ytd/FlqWmyw==}
-    engines: {node: '>=18'}
 
   core-js-compat@3.50.0:
     resolution: {integrity: sha512-XGpFGbMLHwSt74YLTKho7Ib242qi6O8MSX+sRokV4oz7iKXvQWGYZthjIhjRGMxjzVkAubBO512dKGYcefmX3Q==}
@@ -4577,10 +4551,6 @@ packages:
     resolution: {integrity: sha512-YsGpe3WHLK8ZYi4tWDg2Jy3ebRz2rXowDxnld4bkQB00cc/1Zw9AWnC0i9ztDJitivtQvaI9KaLyKrc+hBW0yg==}
     engines: {node: '>=8'}
 
-  filter-obj@6.1.0:
-    resolution: {integrity: sha512-xdMtCAODmPloU9qtmPcdBV9Kd27NtMse+4ayThxqIHUES5Z2S6bGpap5PpdmNM56ub7y3i1eyr+vJJIIgWGKmA==}
-    engines: {node: '>=18'}
-
   finalhandler@2.1.1:
     resolution: {integrity: sha512-S8KoZgRZN+a5rNwqTxlZZePjT/4cnm0ROV70LedRHZ0p8u9fRID0hJUZQpkKLzro8LfmC8sx23bY6tVNxv8pQA==}
     engines: {node: '>= 18.0.0'}
@@ -4797,6 +4767,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   global-directory@4.0.1:
     resolution: {integrity: sha512-wHTUcDUoZ1H5/0iVqEudYW4/kAlN5cZ3j/bXn0Dpbizl9iaUVeWSHqiOjsgk6OW2bkLclbBjzewBz6weQ1zA2Q==}
@@ -5235,10 +5206,6 @@ packages:
   is-path-inside@4.0.0:
     resolution: {integrity: sha512-lJJV/5dYS+RcL8uQdBDW9c9uWFLLBNRyFhnAKXw5tVqLlKZ4RMGZKv+YQ/IA3OhD+RpbJa1LLFM1FQPGyIXvOA==}
     engines: {node: '>=12'}
-
-  is-plain-obj@2.1.0:
-    resolution: {integrity: sha512-YWnfyRwxL/+SsrWYfOpUtz5b3YD+nyfkHvjbcanzk8zgyO4ASD67uVMRt8k5bM4lLMDnXfriRhOpemw+NfT1eA==}
-    engines: {node: '>=8'}
 
   is-plain-obj@4.1.0:
     resolution: {integrity: sha512-+Pgi+vMuUNkJyExiMBt5IlFoMyKnr5zhJ4Uspz58WOhBF5QoIZkFyNHIbBAtHwzVAgk5RtndVNsDRN61/mmDqg==}
@@ -5722,10 +5689,6 @@ packages:
     resolution: {integrity: sha512-Snk314V5ayFLhp3fkUREub6WtjBfPdCPY1Ln8/8munuLuiYhsABgBVWsozAG+MWMbVEvcdcpbi9R7ww22l9Q3g==}
     engines: {node: '>=18'}
 
-  merge-options@3.0.4:
-    resolution: {integrity: sha512-2Sug1+knBjkaMsMgf1ctR1Ujx+Ayku4EdJN4Z+C2+JzoeF7A3OZ9KM2GY0CpQS51NR61LTurMJrRKPhSs3ZRTQ==}
-    engines: {node: '>=10'}
-
   merge-stream@2.0.0:
     resolution: {integrity: sha512-abv/qOcuPfk3URPfDzmZU1LKmuw8kT+0nIHvKrKgFrwifol/doWcdA4ZqsWQ8ENrFKkd67Mfpo/LovbIUsbt3w==}
 
@@ -5896,8 +5859,8 @@ packages:
     resolution: {integrity: sha512-NMPBRMJgiQHjbd8phG3Vebdx4kZ1H121rbl5IkMqeOsahptB9BKo/d7oJ3zTXqTgagn2bWlNSXkh0QUGM31RYg==}
     engines: {node: '>=18'}
 
-  netlify-cli@27.19.0:
-    resolution: {integrity: sha512-tsJuEmTWH1rbg7JSKYUwCfO4jQtd++VDVdH5HdOiZTteMPFWqWU2y/SHD3hFjxlHhdMWILST6eymwTY3HUCTOg==}
+  netlify-cli@27.33.0:
+    resolution: {integrity: sha512-hlxGDa81UR2cweKNPGqijhSqFUuNqTp56r0XJJqAq0wAv5YfsOjMPXLNBFGJCJ0ZIpHKSJDquHA2ZJrNdlFD3A==}
     engines: {node: '>=22.13.0'}
     hasBin: true
 
@@ -6095,10 +6058,6 @@ packages:
     resolution: {integrity: sha512-19YVAg7T+WTrxggPukVq7DjTv6+PJ867TmhCvBsYwmbFCsZd344rq2Ld1p0wo8f8Qrrhgp82c6FJRqdXWtSEhg==}
     engines: {node: '>= 0.4'}
 
-  p-event@6.0.1:
-    resolution: {integrity: sha512-Q6Bekk5wpzW5qIyUP4gdMEujObYstZl6DMMOSenwBvV0BlE5LkDwkjs5yHbZmdCEq2o4RJx4tE1vwxFVf2FG1w==}
-    engines: {node: '>=16.17'}
-
   p-filter@4.1.0:
     resolution: {integrity: sha512-37/tPdZ3oJwHaS3gNJdenCDB3Tz26i9sjhnguBtvN0vYlRIiDNnvTWkuh+0hETV9rLPdJ3rlL3yVOYPIAnM8rw==}
     engines: {node: '>=18'}
@@ -6138,10 +6097,6 @@ packages:
   p-retry@6.2.1:
     resolution: {integrity: sha512-hEt02O4hUct5wtwg4H4KcWgDdm+l1bOaEy/hWzd8xtXB9BqxTWBBhb+2ImAtH4Cv4rPjV76xN3Zumqk3k3AhhQ==}
     engines: {node: '>=16.17'}
-
-  p-timeout@6.1.4:
-    resolution: {integrity: sha512-MyIV3ZA/PmyBN/ud8vV9XzwTrNtR4jFrObymZYnZqMmW0zA8Z17vnT0rBgFE/TlohB+YCHqXMgZzb3Csp49vqg==}
-    engines: {node: '>=14.16'}
 
   p-timeout@7.0.2:
     resolution: {integrity: sha512-prbX4Z3YszrFNgH+MW5Zoeq3baXrMtP/MQnFeET90UB/GtGcGDQ5Usg9OCy6ETjTTntOw1SL2z9fMPUppN3Guw==}
@@ -6944,10 +6899,6 @@ packages:
   slashes@3.0.12:
     resolution: {integrity: sha512-Q9VME8WyGkc7pJf6QEkj3wE+2CnvZMI+XJhwdTPR8Z/kWQRXi7boAWLDibRPyHRTUTPx5FaU7MsyrjI3yLB4HA==}
 
-  slice-ansi@9.0.0:
-    resolution: {integrity: sha512-SO/3iYL5S3W57LLEniscOGPZgOqZUPCx6d3dB+52B80yJ0XstzsC/eV8gnA4tM3MHDrKz+OCFSLNjswdSC+/bA==}
-    engines: {node: '>=22'}
-
   slice-ansi@9.0.1:
     resolution: {integrity: sha512-aBY19bn/XA+hKOKX0qL7Z0UfdBsbQvc9hn993U8ALUjzxCvDcuZqLoRXjGJrUARWAlwMnsRVD9sw2AFNOYvalA==}
     engines: {node: '>=22'}
@@ -7117,10 +7068,13 @@ packages:
     resolution: {integrity: sha512-drKKsqvDBxVRn4ySU67iQ5nQBuo/1xyYeBfdhDde112PkqrS3+95KPnpDs5hFRcmrW+q6+gbyywYYYR14oWFtw==}
     engines: {node: '>= 16'}
     peerDependencies:
+      css-to-react-native: '>= 3.2.0'
       react: '>= 16.8.0'
       react-dom: '>= 16.8.0'
       react-native: '>= 0.68.0'
     peerDependenciesMeta:
+      css-to-react-native:
+        optional: true
       react-dom:
         optional: true
       react-native:
@@ -7232,13 +7186,6 @@ packages:
     resolution: {integrity: sha512-iHtaIWWIbMDkCeJdTBzZFGgbluE5J+oHlb2g7+oAz1S1gpuVpabRZdQyd471Vl8UUkcz2vXSL8xZH2kyCe8tfA==}
     hasBin: true
 
-  tmp-promise@3.0.3:
-    resolution: {integrity: sha512-RwM7MoPojPxsOBYnyd2hy0bxtIlVrihNs9pj5SUvY8Zz1sQcQG2tG1hSr8PDxfgEB8RNKDhqbIlroIarSNDNsQ==}
-
-  tmp@0.2.7:
-    resolution: {integrity: sha512-e0votIpp4Uo2AJYSzVHV6xCcawuiez3DzqDAbrTc3YxBkplN6e+dM13ZeIcZnDg/QpSuU2zfZ3rzwY8ukEnaXw==}
-    engines: {node: '>=14.14'}
-
   to-regex-range@5.0.1:
     resolution: {integrity: sha512-65P7iz6X5yEr1cwcgvQxbbIw7Uk3gOy5dIdtZ4rDveLqhrdJP+Li/Hx6tyK0NEb+2GCyneCMJiGqrADCSNk8sQ==}
     engines: {node: '>=8.0'}
@@ -7328,10 +7275,6 @@ packages:
 
   type-fest@5.10.0:
     resolution: {integrity: sha512-NoSdpq/WEiAg5sjmBkmV/hfxv6HJH4NqPNrqjtSO5CwRmpsDfaf4begxW34KdJykH/l1yHtwBWQkCRdoXO8mPA==}
-    engines: {node: '>=20'}
-
-  type-fest@5.9.0:
-    resolution: {integrity: sha512-yANm3Jr3GiJ1qgJlxGAVxTOIcEOk1rhQHamlXtnrCK7EHP4HeM9OGxtMg/W7HFdrVzw/ZWJKGVIJusVH85sLtw==}
     engines: {node: '>=20'}
 
   type-is@2.1.0:
@@ -8928,9 +8871,9 @@ snapshots:
 
   '@codemirror/theme-one-dark@6.1.3':
     dependencies:
-      '@codemirror/language': 6.12.4
+      '@codemirror/language': 6.13.1
       '@codemirror/state': 6.7.6
-      '@codemirror/view': 6.43.13
+      '@codemirror/view': 6.43.15
       '@lezer/highlight': 1.2.3
 
   '@codemirror/view@6.43.13':
@@ -9844,23 +9787,23 @@ snapshots:
       '@tybys/wasm-util': 0.10.4
     optional: true
 
+  '@netlify/access-dev@0.1.1': {}
+
   '@netlify/ai@1.0.4':
     dependencies:
-      '@netlify/api': 15.1.6
+      '@netlify/api': 15.1.8
 
-  '@netlify/api@15.1.6':
+  '@netlify/api@15.1.8':
     dependencies:
-      '@netlify/open-api': 2.63.1
+      '@netlify/open-api': 3.2.0
       node-fetch: 3.3.2
       picoquery: 2.5.0
 
-  '@netlify/binary-info@1.0.0': {}
-
-  '@netlify/blobs@11.1.4(supports-color@11.0.0)':
+  '@netlify/blobs@11.1.15(supports-color@11.0.0)':
     dependencies:
-      '@netlify/dev-utils': 6.0.3
-      '@netlify/otel': 7.0.4(supports-color@11.0.0)
-      '@netlify/runtime-utils': 3.0.0
+      '@netlify/dev-utils': 6.1.3
+      '@netlify/otel': 7.0.11(supports-color@11.0.0)
+      '@netlify/runtime-utils': 3.2.1
     transitivePeerDependencies:
       - supports-color
 
@@ -9885,19 +9828,19 @@ snapshots:
       yaml: 2.9.1
       yargs: 17.7.3
 
-  '@netlify/build@37.7.6(@opentelemetry/api@1.9.1)(@types/node@26.6.4)(picomatch@4.0.7)':
+  '@netlify/build@37.11.4(@opentelemetry/api@1.9.1)(@types/node@26.6.4)(picomatch@4.0.7)':
     dependencies:
       '@bugsnag/js': 9.1.0
-      '@netlify/blobs': 11.1.4(supports-color@11.0.0)
+      '@netlify/blobs': 11.1.9(supports-color@11.0.0)
       '@netlify/cache-utils': 7.1.3
-      '@netlify/config': 25.6.2
-      '@netlify/edge-bundler': 16.2.0
-      '@netlify/functions-utils': 7.1.22(supports-color@11.0.0)
+      '@netlify/config': 25.9.2
+      '@netlify/edge-bundler': 16.2.2
+      '@netlify/functions-utils': 7.1.27(supports-color@11.0.0)
       '@netlify/git-utils': 7.1.1
       '@netlify/opentelemetry-utils': 4.0.1(@opentelemetry/api@1.9.1)
       '@netlify/plugins-list': 6.81.12
       '@netlify/run-utils': 7.1.0
-      '@netlify/zip-it-and-ship-it': 16.6.0(supports-color@11.0.0)
+      '@netlify/zip-it-and-ship-it': 16.9.2(supports-color@11.0.0)
       '@opentelemetry/api': 1.9.1
       '@sindresorhus/slugify': 2.2.1
       ansis: 4.4.0
@@ -9948,13 +9891,13 @@ snapshots:
     dependencies:
       '@netlify/runtime-utils': 3.0.0
 
-  '@netlify/cache@4.2.1':
+  '@netlify/cache@4.2.5':
     dependencies:
-      '@netlify/runtime-utils': 3.0.1
+      '@netlify/runtime-utils': 3.2.1
 
-  '@netlify/config@25.6.2':
+  '@netlify/config@25.9.2':
     dependencies:
-      '@netlify/api': 15.1.6
+      '@netlify/api': 15.1.8
       '@netlify/headers-parser': 10.1.1
       '@netlify/redirect-parser': 16.1.1
       cron-parser: 5.10.1
@@ -9978,20 +9921,6 @@ snapshots:
       '@electric-sql/pglite': 0.3.16
       pg-gateway: 0.3.0-beta.4
 
-  '@netlify/dev-utils@6.0.3':
-    dependencies:
-      '@whatwg-node/server': 0.11.0
-      ansis: 4.4.0
-      atomically: 2.1.1
-      chokidar: 5.0.0
-      decache: 4.6.2
-      dettle: 1.0.5
-      dot-prop: 9.0.0
-      empathic: 2.1.0
-      env-paths: 3.0.0
-      parse-gitignore: 2.0.0
-      semver: 7.8.5
-
   '@netlify/dev-utils@6.1.0':
     dependencies:
       '@napi-rs/keyring': 2.1.2
@@ -10007,20 +9936,36 @@ snapshots:
       parse-gitignore: 2.0.0
       semver: 7.8.5
 
-  '@netlify/dev@5.2.0(@types/node@26.6.4)(supports-color@11.0.0)(unstorage@1.17.5)':
+  '@netlify/dev-utils@6.1.3':
     dependencies:
+      '@napi-rs/keyring': 2.1.2
+      '@whatwg-node/server': 0.11.0
+      ansis: 4.4.0
+      atomically: 2.1.1
+      chokidar: 5.0.0
+      decache: 4.6.2
+      dettle: 1.0.5
+      dot-prop: 9.0.0
+      empathic: 2.1.0
+      env-paths: 3.0.0
+      parse-gitignore: 2.0.0
+      semver: 7.8.5
+
+  '@netlify/dev@5.3.0(@types/node@26.6.4)(supports-color@11.0.0)(unstorage@1.17.5)':
+    dependencies:
+      '@netlify/access-dev': 0.1.1
       '@netlify/ai': 1.0.4
-      '@netlify/blobs': 11.1.9(supports-color@11.0.0)
-      '@netlify/config': 25.6.2
+      '@netlify/blobs': 11.1.15(supports-color@11.0.0)
+      '@netlify/config': 25.9.2
       '@netlify/database-dev': 1.0.2
-      '@netlify/dev-utils': 6.1.0
-      '@netlify/edge-functions-dev': 2.0.8
-      '@netlify/functions-dev': 2.0.18(supports-color@11.0.0)
-      '@netlify/headers': 3.0.6
-      '@netlify/images': 2.0.7(@types/node@26.6.4)(unstorage@1.17.5)
-      '@netlify/redirects': 4.1.4
-      '@netlify/runtime': 5.0.14(supports-color@11.0.0)
-      '@netlify/server-dev': 0.1.8
+      '@netlify/dev-utils': 6.1.3
+      '@netlify/edge-functions-dev': 2.1.0
+      '@netlify/functions-dev': 2.0.25(supports-color@11.0.0)
+      '@netlify/headers': 3.0.9
+      '@netlify/images': 2.0.10(@types/node@26.6.4)(unstorage@1.17.5)
+      '@netlify/redirects': 4.1.7
+      '@netlify/runtime': 6.0.2(supports-color@11.0.0)
+      '@netlify/server-dev': 0.1.14
       '@netlify/static': 4.0.1
       ulid: 3.0.2
     transitivePeerDependencies:
@@ -10033,7 +9978,7 @@ snapshots:
       - supports-color
       - unstorage
 
-  '@netlify/edge-bundler@16.2.0':
+  '@netlify/edge-bundler@16.2.2':
     dependencies:
       '@import-maps/resolve': 2.0.0
       acorn: 8.18.0
@@ -10044,36 +9989,40 @@ snapshots:
       esbuild: 0.28.1
       execa: 8.0.1
       find-up: 7.0.0
+      modern-tar: 0.8.6
       node-stream-zip: 1.16.0
       p-retry: 6.2.1
       parse-imports: 2.2.1
       semver: 7.8.5
-      tar: 7.5.22
       urlpattern-polyfill: 8.0.2
 
-  '@netlify/edge-functions-bootstrap@2.16.0': {}
+  '@netlify/edge-functions-bootstrap@4.1.0': {}
 
-  '@netlify/edge-functions-bootstrap@3.2.0': {}
+  '@netlify/edge-functions-bootstrap@4.2.0': {}
 
-  '@netlify/edge-functions-dev@2.0.8':
+  '@netlify/edge-functions-dev@2.1.0':
     dependencies:
-      '@netlify/dev-utils': 6.1.0
-      '@netlify/edge-bundler': 16.2.0
-      '@netlify/edge-functions': 4.0.4
-      '@netlify/edge-functions-bootstrap': 2.16.0
-      '@netlify/runtime-utils': 3.0.1
+      '@netlify/dev-utils': 6.1.3
+      '@netlify/edge-bundler': 16.2.2
+      '@netlify/edge-functions': 5.1.1
+      '@netlify/edge-functions-bootstrap': 4.1.0
+      '@netlify/runtime-utils': 3.2.1
       get-port: 7.2.0
 
   '@netlify/edge-functions@4.0.4':
     dependencies:
       '@netlify/types': 3.3.1
 
-  '@netlify/functions-dev@2.0.18(supports-color@11.0.0)':
+  '@netlify/edge-functions@5.1.1':
     dependencies:
-      '@netlify/blobs': 11.1.9(supports-color@11.0.0)
-      '@netlify/dev-utils': 6.1.0
-      '@netlify/functions': 6.1.1
-      '@netlify/zip-it-and-ship-it': 16.6.0(supports-color@11.0.0)
+      '@netlify/types': 4.1.0
+
+  '@netlify/functions-dev@2.0.25(supports-color@11.0.0)':
+    dependencies:
+      '@netlify/blobs': 11.1.15(supports-color@11.0.0)
+      '@netlify/dev-utils': 6.1.3
+      '@netlify/functions': 7.1.1
+      '@netlify/zip-it-and-ship-it': 16.9.2(supports-color@11.0.0)
       cron-parser: 5.10.1
       decache: 4.6.2
       is-stream: 4.0.1
@@ -10091,9 +10040,9 @@ snapshots:
       - rollup
       - supports-color
 
-  '@netlify/functions-utils@7.1.22(supports-color@11.0.0)':
+  '@netlify/functions-utils@7.1.27(supports-color@11.0.0)':
     dependencies:
-      '@netlify/zip-it-and-ship-it': 16.6.0(supports-color@11.0.0)
+      '@netlify/zip-it-and-ship-it': 16.9.2(supports-color@11.0.0)
       junk: 4.0.1
     transitivePeerDependencies:
       - bare-abort-controller
@@ -10108,10 +10057,10 @@ snapshots:
       '@netlify/cache': 4.2.0
       '@netlify/types': 3.3.0
 
-  '@netlify/functions@6.1.1':
+  '@netlify/functions@7.1.1':
     dependencies:
-      '@netlify/cache': 4.2.1
-      '@netlify/types': 3.3.1
+      '@netlify/cache': 4.2.5
+      '@netlify/types': 4.1.0
 
   '@netlify/git-utils@7.1.1':
     dependencies:
@@ -10124,9 +10073,16 @@ snapshots:
       escape-string-regexp: 5.0.0
       smol-toml: 1.8.0
 
-  '@netlify/headers@3.0.6':
+  '@netlify/headers@3.0.9':
     dependencies:
       '@netlify/headers-parser': 10.1.1
+
+  '@netlify/images@2.0.10(@types/node@26.6.4)(unstorage@1.17.5)':
+    dependencies:
+      ipx: 4.1.0(@types/node@26.6.4)(unstorage@1.17.5)
+    transitivePeerDependencies:
+      - '@types/node'
+      - unstorage
 
   '@netlify/images@2.0.7(@types/node@26.6.4)(unstorage@1.17.5)':
     dependencies:
@@ -10186,19 +10142,19 @@ snapshots:
       '@netlify/local-functions-proxy-win32-ia32': 1.1.1
       '@netlify/local-functions-proxy-win32-x64': 1.1.1
 
-  '@netlify/open-api@2.63.1': {}
+  '@netlify/open-api@3.2.0': {}
 
   '@netlify/opentelemetry-utils@4.0.1(@opentelemetry/api@1.9.1)':
     dependencies:
       '@opentelemetry/api': 1.9.1
 
-  '@netlify/otel@7.0.4(supports-color@11.0.0)':
+  '@netlify/otel@7.0.11(supports-color@11.0.0)':
     dependencies:
       '@opentelemetry/api': 1.9.1
-      '@opentelemetry/core': 2.10.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/instrumentation': 0.221.0(@opentelemetry/api@1.9.1)(supports-color@11.0.0)
-      '@opentelemetry/resources': 2.10.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/sdk-trace-node': 2.10.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/instrumentation': 0.223.2(@opentelemetry/api@1.9.1)(supports-color@11.0.0)
+      '@opentelemetry/resources': 2.12.0(@opentelemetry/api@1.9.1)
+      '@opentelemetry/sdk-trace-node': 2.12.0(@opentelemetry/api@1.9.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -10223,9 +10179,9 @@ snapshots:
       fast-safe-stringify: 2.1.1
       smol-toml: 1.8.0
 
-  '@netlify/redirects@4.1.4':
+  '@netlify/redirects@4.1.7':
     dependencies:
-      '@netlify/dev-utils': 6.1.0
+      '@netlify/dev-utils': 6.1.3
       '@netlify/redirect-matcher': 0.8.0
       '@netlify/redirect-parser': 16.1.1
       cookie: 2.0.1
@@ -10239,22 +10195,28 @@ snapshots:
 
   '@netlify/runtime-utils@3.0.1': {}
 
-  '@netlify/runtime@5.0.14(supports-color@11.0.0)':
+  '@netlify/runtime-utils@3.2.1': {}
+
+  '@netlify/runtime@6.0.2(supports-color@11.0.0)':
     dependencies:
-      '@netlify/blobs': 11.1.9(supports-color@11.0.0)
-      '@netlify/cache': 4.2.1
-      '@netlify/runtime-utils': 3.0.1
-      '@netlify/types': 3.3.1
+      '@netlify/blobs': 11.1.15(supports-color@11.0.0)
+      '@netlify/cache': 4.2.5
+      '@netlify/runtime-utils': 3.2.1
+      '@netlify/types': 4.1.0
     transitivePeerDependencies:
       - supports-color
 
-  '@netlify/server-dev@0.1.8':
+  '@netlify/server-dev@0.1.14':
     dependencies:
-      '@netlify/dev-utils': 6.1.0
+      '@netlify/dev-utils': 6.1.3
       '@netlify/serverless-functions-api': 2.24.0
       get-port: 7.2.0
 
   '@netlify/serverless-functions-api@2.24.0':
+    dependencies:
+      '@netlify/types': 2.8.0
+
+  '@netlify/serverless-functions-api@2.33.0':
     dependencies:
       '@netlify/types': 2.8.0
 
@@ -10268,36 +10230,30 @@ snapshots:
 
   '@netlify/types@3.3.1': {}
 
-  '@netlify/zip-it-and-ship-it@16.6.0(supports-color@11.0.0)':
+  '@netlify/types@4.1.0': {}
+
+  '@netlify/zip-it-and-ship-it@16.9.2(supports-color@11.0.0)':
     dependencies:
       '@babel/parser': 7.29.8
       '@babel/types': 7.29.8
-      '@netlify/binary-info': 1.0.0
-      '@netlify/serverless-functions-api': 2.24.0
+      '@netlify/serverless-functions-api': 2.33.0
       '@opentelemetry/api': 1.9.1
       '@vercel/nft': 1.3.1(supports-color@11.0.0)
       archiver: 8.0.0
       common-path-prefix: 3.0.0
-      copy-file: 11.1.0
       es-module-lexer: 1.7.0
       esbuild: 0.28.1
       execa: 8.0.1
       fast-glob: 3.3.3
-      filter-obj: 6.1.0
       find-up: 7.0.0
-      is-path-inside: 4.0.0
       junk: 4.0.1
-      locate-path: 7.2.0
-      merge-options: 3.0.4
       minimatch: 10.2.6
       normalize-path: 3.0.0
       p-map: 7.0.8
-      path-exists: 5.0.0
       precinct: 12.3.2(supports-color@11.0.0)
       require-package-name: 2.0.1
       resolve: 2.0.0-next.7
       semver: 7.8.5
-      tmp-promise: 3.0.3
       toml: 5.0.1
       unixify: 1.0.0
       urlpattern-polyfill: 8.0.2
@@ -10361,42 +10317,20 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  '@opentelemetry/api-logs@0.221.0':
-    dependencies:
-      '@opentelemetry/api': 1.9.1
-
   '@opentelemetry/api-logs@0.223.2':
     dependencies:
       '@opentelemetry/api': 1.9.1
 
   '@opentelemetry/api@1.9.1': {}
 
-  '@opentelemetry/context-async-hooks@2.10.0(@opentelemetry/api@1.9.1)':
-    dependencies:
-      '@opentelemetry/api': 1.9.1
-
   '@opentelemetry/context-async-hooks@2.12.0(@opentelemetry/api@1.9.1)':
     dependencies:
       '@opentelemetry/api': 1.9.1
-
-  '@opentelemetry/core@2.10.0(@opentelemetry/api@1.9.1)':
-    dependencies:
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/semantic-conventions': 1.43.0
 
   '@opentelemetry/core@2.12.0(@opentelemetry/api@1.9.1)':
     dependencies:
       '@opentelemetry/api': 1.9.1
       '@opentelemetry/semantic-conventions': 1.43.0
-
-  '@opentelemetry/instrumentation@0.221.0(@opentelemetry/api@1.9.1)(supports-color@11.0.0)':
-    dependencies:
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/api-logs': 0.221.0
-      import-in-the-middle: 3.5.1
-      require-in-the-middle: 8.0.1(supports-color@11.0.0)
-    transitivePeerDependencies:
-      - supports-color
 
   '@opentelemetry/instrumentation@0.223.2(@opentelemetry/api@1.9.1)(supports-color@11.0.0)':
     dependencies:
@@ -10407,24 +10341,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@opentelemetry/resources@2.10.0(@opentelemetry/api@1.9.1)':
-    dependencies:
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/core': 2.10.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/semantic-conventions': 1.43.0
-
   '@opentelemetry/resources@2.12.0(@opentelemetry/api@1.9.1)':
     dependencies:
       '@opentelemetry/api': 1.9.1
       '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/semantic-conventions': 1.43.0
-
-  '@opentelemetry/sdk-trace-base@2.10.0(@opentelemetry/api@1.9.1)':
-    dependencies:
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/core': 2.10.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/resources': 2.10.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/sdk-trace': 2.10.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
 
   '@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1)':
@@ -10435,26 +10355,12 @@ snapshots:
       '@opentelemetry/sdk-trace': 2.12.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
 
-  '@opentelemetry/sdk-trace-node@2.10.0(@opentelemetry/api@1.9.1)':
-    dependencies:
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/context-async-hooks': 2.10.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/core': 2.10.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/sdk-trace-base': 2.10.0(@opentelemetry/api@1.9.1)
-
   '@opentelemetry/sdk-trace-node@2.12.0(@opentelemetry/api@1.9.1)':
     dependencies:
       '@opentelemetry/api': 1.9.1
       '@opentelemetry/context-async-hooks': 2.12.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/core': 2.12.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/sdk-trace-base': 2.12.0(@opentelemetry/api@1.9.1)
-
-  '@opentelemetry/sdk-trace@2.10.0(@opentelemetry/api@1.9.1)':
-    dependencies:
-      '@opentelemetry/api': 1.9.1
-      '@opentelemetry/core': 2.10.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/resources': 2.10.0(@opentelemetry/api@1.9.1)
-      '@opentelemetry/semantic-conventions': 1.43.0
 
   '@opentelemetry/sdk-trace@2.12.0(@opentelemetry/api@1.9.1)':
     dependencies:
@@ -12542,13 +12448,13 @@ snapshots:
 
   codemirror@6.0.2:
     dependencies:
-      '@codemirror/autocomplete': 6.20.3
+      '@codemirror/autocomplete': 6.20.4
       '@codemirror/commands': 6.11.1
-      '@codemirror/language': 6.12.4
+      '@codemirror/language': 6.13.1
       '@codemirror/lint': 6.9.7
       '@codemirror/search': 6.7.2
       '@codemirror/state': 6.7.6
-      '@codemirror/view': 6.43.13
+      '@codemirror/view': 6.43.15
 
   color-convert@2.0.1:
     dependencies:
@@ -12647,11 +12553,6 @@ snapshots:
   cookie@1.1.1: {}
 
   cookie@2.0.1: {}
-
-  copy-file@11.1.0:
-    dependencies:
-      graceful-fs: 4.2.11
-      p-event: 6.0.1
 
   core-js-compat@3.50.0:
     dependencies:
@@ -13441,8 +13342,6 @@ snapshots:
     dependencies:
       to-regex-range: 5.0.1
 
-  filter-obj@6.1.0: {}
-
   finalhandler@2.1.1(supports-color@11.0.0):
     dependencies:
       debug: 4.4.3(supports-color@11.0.0)
@@ -14110,8 +14009,6 @@ snapshots:
 
   is-path-inside@4.0.0: {}
 
-  is-plain-obj@2.1.0: {}
-
   is-plain-obj@4.1.0: {}
 
   is-plain-object@2.0.4:
@@ -14488,7 +14385,7 @@ snapshots:
     dependencies:
       ansi-escapes: 7.3.0
       cli-cursor: 5.0.0
-      slice-ansi: 9.0.0
+      slice-ansi: 9.0.1
       string-width: 8.2.2
       strip-ansi: 7.2.0
       wrap-ansi: 10.0.2
@@ -14573,10 +14470,6 @@ snapshots:
   mendoza@3.0.8: {}
 
   merge-descriptors@2.0.0: {}
-
-  merge-options@3.0.4:
-    dependencies:
-      is-plain-obj: 2.1.0
 
   merge-stream@2.0.0: {}
 
@@ -14705,28 +14598,29 @@ snapshots:
     dependencies:
       content-type: 2.1.0
 
-  netlify-cli@27.19.0(@types/node@26.6.4)(picomatch@4.0.7)(supports-color@11.0.0)(unstorage@1.17.5):
+  netlify-cli@27.33.0(@types/node@26.6.4)(picomatch@4.0.7)(supports-color@11.0.0)(unstorage@1.17.5):
     dependencies:
       '@fastify/static': 10.1.3
       '@inquirer/prompts': 8.7.5(@types/node@26.6.4)
+      '@netlify/access-dev': 0.1.1
       '@netlify/ai': 1.0.4
-      '@netlify/api': 15.1.6
+      '@netlify/api': 15.1.8
       '@netlify/blobs': 11.1.9(supports-color@11.0.0)
-      '@netlify/build': 37.7.6(@opentelemetry/api@1.9.1)(@types/node@26.6.4)(picomatch@4.0.7)
+      '@netlify/build': 37.11.4(@opentelemetry/api@1.9.1)(@types/node@26.6.4)(picomatch@4.0.7)
       '@netlify/build-info': 11.3.1
-      '@netlify/config': 25.6.2
-      '@netlify/dev': 5.2.0(@types/node@26.6.4)(supports-color@11.0.0)(unstorage@1.17.5)
-      '@netlify/dev-utils': 6.1.0
-      '@netlify/edge-bundler': 16.2.0
+      '@netlify/config': 25.9.2
+      '@netlify/dev': 5.3.0(@types/node@26.6.4)(supports-color@11.0.0)(unstorage@1.17.5)
+      '@netlify/dev-utils': 6.1.3
+      '@netlify/edge-bundler': 16.2.2
       '@netlify/edge-functions': 4.0.4
-      '@netlify/edge-functions-bootstrap': 3.2.0
+      '@netlify/edge-functions-bootstrap': 4.2.0
       '@netlify/headers-parser': 10.1.1
       '@netlify/images': 2.0.7(@types/node@26.6.4)(unstorage@1.17.5)
       '@netlify/local-functions-proxy': 2.0.3
       '@netlify/redirect-matcher': 0.7.0
       '@netlify/redirect-parser': 16.1.1
-      '@netlify/server-dev': 0.1.8
-      '@netlify/zip-it-and-ship-it': 16.6.0(supports-color@11.0.0)
+      '@netlify/server-dev': 0.1.14
+      '@netlify/zip-it-and-ship-it': 16.9.2(supports-color@11.0.0)
       '@opentelemetry/api': 1.9.1
       '@pnpm/tabtab': 0.5.4(supports-color@11.0.0)
       ansi-escapes: 7.3.0
@@ -15030,10 +14924,6 @@ snapshots:
       object-keys: 1.1.1
       safe-push-apply: 1.0.0
 
-  p-event@6.0.1:
-    dependencies:
-      p-timeout: 6.1.4
-
   p-filter@4.1.0:
     dependencies:
       p-map: 7.0.8
@@ -15074,8 +14964,6 @@ snapshots:
       '@types/retry': 0.12.2
       is-network-error: 1.3.2
       retry: 0.13.1
-
-  p-timeout@6.1.4: {}
 
   p-timeout@7.0.2: {}
 
@@ -15504,14 +15392,14 @@ snapshots:
     dependencies:
       find-up-simple: 1.0.1
       read-pkg: 10.1.0
-      type-fest: 5.9.0
+      type-fest: 5.10.0
 
   read-pkg@10.1.0:
     dependencies:
       '@types/normalize-package-data': 2.4.4
       normalize-package-data: 8.0.0
       parse-json: 8.3.0
-      type-fest: 5.9.0
+      type-fest: 5.10.0
       unicorn-magic: 0.4.0
 
   read-pkg@9.0.1:
@@ -16108,11 +15996,6 @@ snapshots:
 
   slashes@3.0.12: {}
 
-  slice-ansi@9.0.0:
-    dependencies:
-      ansi-styles: 6.2.3
-      is-fullwidth-code-point: 5.1.0
-
   slice-ansi@9.0.1:
     dependencies:
       ansi-styles: 6.2.3
@@ -16425,12 +16308,6 @@ snapshots:
     dependencies:
       tldts-core: 7.4.13
 
-  tmp-promise@3.0.3:
-    dependencies:
-      tmp: 0.2.7
-
-  tmp@0.2.7: {}
-
   to-regex-range@5.0.1:
     dependencies:
       is-number: 7.0.0
@@ -16513,10 +16390,6 @@ snapshots:
   type-fest@4.41.0: {}
 
   type-fest@5.10.0:
-    dependencies:
-      tagged-tag: 1.0.0
-
-  type-fest@5.9.0:
     dependencies:
       tagged-tag: 1.0.0
 
